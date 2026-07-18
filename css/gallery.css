@@ -1,0 +1,1011 @@
+/* ===============================
+        GOOGLE RESET
+================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f5f0e6;
+
+    color:#222;
+
+    overflow-x:hidden;
+
+}
+
+/* ===============================
+        NAVBAR
+================================== */
+
+.navbar{
+
+    background:rgba(20,20,20,.82);
+
+    backdrop-filter:blur(12px);
+
+    transition:.4s;
+
+}
+
+.logo{
+
+    font-family:'Cinzel',serif;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#fff !important;
+
+    letter-spacing:4px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+    transition:.35s;
+
+}
+
+.nav-link:hover{
+
+    color:#ffb703 !important;
+
+}
+
+/* ===============================
+            HERO
+================================== */
+
+.hero{
+
+    height:100vh;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+
+    url("../images/canvas.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+}
+
+.overlay{
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.hero-content{
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero-content h5{
+
+    letter-spacing:8px;
+
+    margin-bottom:20px;
+
+    color:#ffd166;
+
+}
+
+.hero-content h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:82px;
+
+    margin-bottom:25px;
+
+    letter-spacing:5px;
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/* ===============================
+        BUTTON
+================================== */
+
+.begin-btn{
+
+    display:inline-block;
+
+    margin-top:45px;
+
+    padding:15px 40px;
+
+    background:#111;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    transition:.4s;
+
+}
+
+.begin-btn:hover{
+
+    background:#ffb703;
+
+    color:black;
+
+    transform:translateY(-5px);
+
+}
+
+/* ===============================
+        INTRO
+================================== */
+
+.intro{
+
+    padding:120px 10%;
+
+    text-align:center;
+
+}
+
+.intro h2{
+
+    font-family:'Cinzel',serif;
+
+    font-size:52px;
+
+    margin-bottom:30px;
+
+}
+
+.intro p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+/* ===============================
+        PAINT DIVIDER
+================================== */
+
+.paint-divider{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    margin:80px 0;
+
+}
+
+.paint-circle{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+}
+
+.blue{
+
+    background:#1e90ff;
+
+}
+
+.brown{
+
+    background:#8b5e3c;
+
+}
+
+.grey{
+
+    background:#777;
+
+}
+
+.paint-line{
+
+    width:8px;
+
+    height:180px;
+
+    margin-top:15px;
+
+    border-radius:20px;
+
+    background:linear-gradient(#1e90ff,#4db8ff);
+
+}
+
+.brown-line{
+
+    background:linear-gradient(#6f4e37,#d2b48c);
+
+}
+
+.grey-line{
+
+    background:linear-gradient(#555,#bbb);
+
+}
+/* ===============================
+        CHAPTER
+================================== */
+
+.chapter{
+
+    padding:100px 8%;
+
+}
+
+.chapter .container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:80px;
+
+}
+
+.chapter.right .container{
+
+    flex-direction:row-reverse;
+
+}
+/* ===============================
+        WOODEN FRAME
+================================== */
+
+.frame{
+
+    background:#6d4c2f;
+
+    padding:18px;
+
+    border-radius:8px;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.35),
+        inset 0 0 8px rgba(255,255,255,.2);
+
+    transition:.5s;
+
+    position:relative;
+
+}
+
+.frame::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:8px;
+
+    border:3px solid rgba(255,255,255,.15);
+
+    border-radius:4px;
+
+}
+
+.frame img{
+
+    width:100%;
+
+    display:block;
+
+    border:8px solid #f7f3eb;
+
+    transition:.5s;
+
+}
+
+.frame:hover{
+
+    transform:translateY(-15px) rotate(-1deg);
+
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.45);
+
+}
+
+.frame:hover img{
+
+    transform:scale(1.03);
+
+}
+/* ===============================
+        INFO CARD
+================================== */
+
+.info{
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.info:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.info h6{
+
+    color:#ff7b00;
+
+    letter-spacing:5px;
+
+    font-size:14px;
+
+    margin-bottom:15px;
+
+}
+
+.info h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:50px;
+
+    margin-bottom:25px;
+
+    color:#222;
+
+}
+
+.info p{
+
+    line-height:2;
+
+    color:#555;
+
+    margin-bottom:30px;
+
+}
+.details{
+
+    display:flex;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.details span{
+
+    display:flex;
+
+    flex-direction:column;
+
+    font-size:14px;
+
+    color:#888;
+
+}
+
+.details strong{
+
+    color:#111;
+
+    font-size:18px;
+
+    margin-top:5px;
+
+}
+.info a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#111;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    transition:.4s;
+
+    font-weight:600;
+
+}
+
+.info a:hover{
+
+    background:#ffb703;
+
+    color:black;
+
+    transform:translateX(10px);
+
+}
+/* ===============================
+        ARTIST SECTION
+================================== */
+
+.artist-section{
+
+    padding:150px 8%;
+
+}
+
+.artist-section .container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:80px;
+
+}
+
+.artist-frame{
+
+    width:450px;
+
+    background:#444;
+
+    padding:18px;
+
+    border-radius:8px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.3);
+
+}
+
+.artist-frame img{
+
+    width:100%;
+
+    display:block;
+
+    border:8px solid white;
+
+}
+
+.artist-info{
+
+    background:white;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+}
+
+.artist-info h5{
+
+    color:#888;
+
+    letter-spacing:5px;
+
+}
+
+.artist-info h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:60px;
+
+    margin:20px 0;
+
+}
+
+.artist-info p{
+
+    line-height:2;
+
+    color:#555;
+
+}
+/* ===============================
+        ENDING
+================================== */
+
+.ending{
+
+    padding:140px 10%;
+
+    text-align:center;
+
+    background:#222;
+
+    color:white;
+
+}
+
+.ending h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:60px;
+
+    margin-bottom:30px;
+
+}
+
+.ending p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:2;
+
+    margin-bottom:50px;
+
+}
+
+.ending a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#ffb703;
+
+    color:black;
+
+    padding:15px 40px;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+}
+footer{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+footer h2{
+
+    font-family:'Cinzel',serif;
+
+    letter-spacing:8px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#bbb;
+
+}
+/* ===========================================
+        PAINT PATH
+=========================================== */
+
+.paint-path{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:30px 0 90px;
+
+}
+
+.stroke{
+
+    width:10px;
+
+    height:180px;
+
+    border-radius:30px;
+
+}
+
+.blue-stroke{
+
+    background:linear-gradient(#1e90ff,#4fc3f7);
+
+}
+
+.brown-stroke{
+
+    background:linear-gradient(#7b4b25,#d2b48c);
+
+}
+
+.grey-stroke{
+
+    background:linear-gradient(#555,#bdbdbd);
+
+}
+
+
+/* ===========================================
+        IMAGE STYLING
+=========================================== */
+
+.frame img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:3px;
+
+}
+
+.frame{
+
+    max-width:450px;
+
+    margin:auto;
+
+}
+
+
+/* ===========================================
+        CHAPTER HOVER
+=========================================== */
+
+.chapter{
+
+    transition:.4s;
+
+}
+
+.chapter:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+/* ===========================================
+        BUTTONS
+=========================================== */
+
+.info a,
+.artist-info a,
+.ending a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 35px;
+
+    background:#111;
+
+    color:white;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.info a:hover,
+.artist-info a:hover,
+.ending a:hover{
+
+    background:#ffb703;
+
+    color:black;
+
+    transform:translateY(-5px);
+
+}
+
+
+/* ===========================================
+        ARTIST SECTION
+=========================================== */
+
+.artist-frame{
+
+    transition:.5s;
+
+}
+
+.artist-frame:hover{
+
+    transform:rotate(-1deg) scale(1.02);
+
+}
+
+.artist-info{
+
+    transition:.5s;
+
+}
+
+.artist-info:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+/* ===========================================
+        ENDING
+=========================================== */
+
+.ending{
+
+    padding:120px 10%;
+
+    text-align:center;
+
+}
+
+.ending h1{
+
+    font-family:'Cinzel',serif;
+
+    font-size:55px;
+
+    margin-bottom:30px;
+
+}
+
+.ending p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:2;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ===========================================
+        FOOTER
+=========================================== */
+
+footer{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    background:#1b1b1b;
+
+    color:white;
+
+}
+
+footer h2{
+
+    font-family:'Cinzel',serif;
+
+    font-size:38px;
+
+    letter-spacing:8px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#bfbfbf;
+
+}
+
+
+/* ===========================================
+        FADE ANIMATION
+=========================================== */
+
+.hero-content,
+.intro,
+.chapter,
+.artist-section,
+.ending{
+
+    animation:fadeUp .9s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===========================================
+        RESPONSIVE
+=========================================== */
+
+@media(max-width:992px){
+
+.chapter .container,
+.artist-section .container{
+
+    flex-direction:column !important;
+
+}
+
+.hero-content h1{
+
+    font-size:55px;
+
+}
+
+.info h1{
+
+    font-size:36px;
+
+}
+
+.artist-info h1{
+
+    font-size:42px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+    background-attachment:scroll;
+
+}
+
+.hero-content h1{
+
+    font-size:42px;
+
+}
+
+.hero-content p{
+
+    font-size:18px;
+
+}
+
+.intro h2{
+
+    font-size:38px;
+
+}
+
+.frame{
+
+    max-width:100%;
+
+}
+
+.details{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.info{
+
+    padding:30px;
+
+}
+
+.artist-info{
+
+    padding:30px;
+
+}
+
+.ending h1{
+
+    font-size:38px;
+
+}
+
+}
+::selection{
+
+background:#ffb703;
+
+color:black;
+
+}
